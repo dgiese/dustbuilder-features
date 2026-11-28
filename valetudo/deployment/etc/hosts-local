@@ -133,6 +133,10 @@ ff02::2         ip6-allrouters
 ::1  aiphotos.dreame.tech
 127.000.0.1  iot.dreame.tech
 ::1  iot.dreame.tech
+127.000.0.1  eu.iot.dreame.tech
+::1  eu.iot.dreame.tech
+127.000.0.1  us.iot.dreame.tech
+::1  us.iot.dreame.tech
 127.000.0.1 cniot.roborock.com
 ::1 cniot.roborock.com
 127.000.0.1 usiot.roborock.com
@@ -161,3 +165,11 @@ ff02::2         ip6-allrouters
 ::1 tracking.india.miui.com
 127.000.0.1 tracking.intl.miui.com
 ::1 tracking.intl.miui.com
+127.000.0.1 git.dreame.tech
+::1 git.dreame.tech
+127.000.0.1 git.kutting.tech
+::1 git.kutting.tech
+127.000.0.1 pmaplog.dreame.tech
+::1 pmaplog.dreame.tech
+127.000.0.1 pmaplog.mova-tech.com
+::1 pmaplog.mova-tech.com

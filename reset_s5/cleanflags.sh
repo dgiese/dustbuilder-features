@@ -1,7 +1,7 @@
 #!/bin/bash
 
 # needs to be bash or echo gets sad and writed wrong data (0x2d instead of 0x01)
-# example integration in https://dustbuilder.xvm.mit.edu/resetfix_maybe/
+# example integration in https://builder.dontvacuum.me/resetfix_maybe/
 
 # shellcheck disable=SC2034
 _DEV="/dev/mmcblk0p5"

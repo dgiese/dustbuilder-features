@@ -57,7 +57,6 @@ if [[ -f ./boot.img ]]; then
 			if [[ -f ./UIMA.bin ]]; then
 				mv ./UI*.bin /tmp/update/
 			fi
-
 			if [[ -f ./valetudo ]]; then
 				echo "Preparation complete, will install valetudo first"
 
